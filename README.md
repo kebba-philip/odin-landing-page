@@ -14,3 +14,8 @@ A responsive landing page built with plain HTML and CSS as part of The Odin Proj
 
 - HTML5
 - CSS3 (Flexbox)
+
+## Credits
+
+- Illustrations: [unDraw](https://undraw.co)
+- Hero photo: [Unsplash](https://unsplash.com)
