@@ -89,7 +89,7 @@
 
 .info h2 {
   font-size: 36px;
-  font-weight: bold;
+  font-weight: 900;
   color: #1f2937;
   margin-bottom: 40px;
 }
@@ -115,4 +115,30 @@
 .card p {
   font-size: 14px;
   color: #6b7280;
+}
+
+/* quote section */
+.quote {
+  background-color: #efe7eb;
+  padding: 80px;
+}
+
+.quote-text {
+  font-size: 36px;
+  font-weight: 300;
+  color: #1f2937;
+  font-style: italic;
+  max-width: 800px;
+  margin: 10px auto 0;
+  text-align: right;
+  margin: 0 auto;
+}
+
+.quote-author {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+  max-width: 800px;
+  margin: 10px auto 0;
+  text-align: right;
 }
