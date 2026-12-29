@@ -17,7 +17,7 @@ A responsive landing page built with plain HTML and CSS as part of The Odin Proj
 
 ## Live Demo
 
-[](https://kebba-philip.github.io/odin-landing-page/)
+[View live site](https://kebba-philip.github.io/odin-landing-page/)
 
 ## Credits
 
