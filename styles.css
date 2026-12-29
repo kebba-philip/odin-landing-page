@@ -178,3 +178,13 @@
   font-weight: bold;
   cursor: pointer;
 }
+
+/*footer*/
+
+.footer {
+  background-color: #1f2937;
+  color: #e5d7eb;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
